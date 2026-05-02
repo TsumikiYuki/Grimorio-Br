@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Grimório BR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Grimório BR</h1>
+  <nav>
+    <a href="#">Raças</a>
+    <a href="#">Classes</a>
+    <a href="#">Armas</a>
+    <a href="#">Itens</a>
+  </nav>
+
+  <div class="user-actions">
+    <button>Login</button>
+    <button>Criar Conta</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- Editor Homebrew -->
+  <section class="editor">
+    <h2>Criar Homebrew</h2>
+
+    <input type="text" placeholder="Título">
+
+    <select>
+      <option>Categoria</option>
+      <option>Raça</option>
+      <option>Classe</option>
+      <option>Arma</option>
+      <option>Item</option>
+    </select>
+
+    <div contenteditable="true" class="rich-editor">
+      Escreva sua homebrew aqui...
+    </div>
+
+    <button>Publicar</button>
+  </section>
+
+  <!-- Feed -->
+  <section class="feed">
+
+    <article class="post" data-id="1">
+      <h3>Raça: Felino Lunar</h3>
+      <p class="author">por @Tsumiki</p>
+
+      <div class="content">
+        Uma raça ágil com conexão com a lua...
+      </div>
+
+      <div class="actions">
+        <button class="upvote">⬆</button>
+        <span>42</span>
+        <button class="downvote">⬇</button>
+      </div>
+
+      <div class="comments">
+        <p><strong>@user1:</strong> Muito roubado kkkkk</p>
+      </div>
+
+      <input type="text" placeholder="Comentar...">
+    </article>
+
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Grimório BR</p>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f14;
+  color: #eaeaf0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: #1a1a22;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #ccc;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+.user-actions button {
+  margin-left: 10px;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.editor {
+  background: #1a1a22;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.editor input,
+.editor select {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+}
+
+.rich-editor {
+  min-height: 150px;
+  background: #0f0f14;
+  padding: 10px;
+  border: 1px solid #333;
+  margin-bottom: 10px;
+}
+
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.post {
+  background: #1a1a22;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.actions {
+  margin-top: 10px;
+}
+
+.actions button {
+  margin-right: 5px;
+}
+
+.comments {
+  margin-top: 10px;
+  font-size: 0.9em;
+  color: #bbb;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #1a1a22;
+}
